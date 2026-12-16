@@ -4,6 +4,8 @@ Après un challenge Root-Me où il fallait désobfusquer du JavaScript, j’ai v
 
 jsdeob est le programme que j’ai écrit pour ça. Il lit le texte, reconnaît la couche du dessus et la retire, puis recommence : échappements, `fromCharCode`, `atob`, packer Dean Edwards, tableaux de chaînes, XOR mono-octet, `eval` d’une chaîne. Le script n’est jamais exécuté.
 
+![Bureau](docs/bureau.png)
+
 ## Page
 
 ```bash
