@@ -1,4 +1,4 @@
-# jsdeob
+# JS Desobfuscate
 
 Après un challenge Root-Me où il fallait désobfusquer du JavaScript, j’ai voulu comprendre comment ces couches s’enlèvent, plutôt que de coller le script dans un outil et d’attendre le résultat.
 
